@@ -12,7 +12,7 @@ from telegram.ext import (
 )
 
 # === Ganti token dengan token bot kamu ===
-TOKEN = "8455602381:AAFNA9FcdzwLGHQA2_LuWhE0IlcHtyUDdP4"
+TOKEN = "8455602381:AAFNA9FcdzwLGHQA2_LuWhE0IlcHtyUDd"
 
 # === Logging ===
 logging.basicConfig(level=logging.INFO, format="%(asctime)s - %(levelname)s - %(message)s")
@@ -157,4 +157,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
 
